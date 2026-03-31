@@ -43,8 +43,8 @@ To successfully execute this script suite, ensure the target environment meets t
 Follow these steps to deploy and run the scripts on your local Linux terminal.
 
 **1. Clone the repository:**
-    git clone https://github.com/amanpanday-18/oss-audit-24BEY10038.git
-    cd oss-audit-24BEY10038
+    https://github.com/nikhilvitbhopal/oss-audit24BET10007.git
+    cd oss-audit24BET10007
 
 **2. Make the scripts executable:**
     chmod +x *.sh
